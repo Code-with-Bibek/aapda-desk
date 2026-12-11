@@ -1,0 +1,3853 @@
+{
+ "hazards": {
+  "16": "High Altitude",
+  "17": "Landslide",
+  "11": "Flood",
+  "4": "Boat Capsize",
+  "20": "Snake Bite",
+  "23": "Thunderbolt",
+  "10": "Fire",
+  "7": "Drowning",
+  "14": "Heavy Rainfall",
+  "45": "Others (Non-Natural)",
+  "24": "Wind Storm",
+  "6": "Cold Wave",
+  "8": "Earthquake",
+  "15": "Helicopter Crash",
+  "43": "Leakage (toxic gas)",
+  "47": "Response Accident",
+  "13": "Hailstorm",
+  "42": "Leakage (radiation)",
+  "9": "Epidemic",
+  "41": "Leakage (chemical)",
+  "5": "Bridge Collapse",
+  "3": "Avalanche",
+  "1": "Aircraft Accident",
+  "28": "Inundation",
+  "35": "Animal flu",
+  "26": "Glacial lake outburst",
+  "40": "Gas explosion",
+  "39": "Food poisoning",
+  "46": "Water Accident",
+  "29": "Soil Erosion",
+  "18": "Other (Natural)",
+  "2": "Animal Incidents",
+  "12": "Forest Fire",
+  "30": "Volcanic eruption",
+  "38": "Famine",
+  "44": "Microorganism attack",
+  "37": "Environmental pollution",
+  "27": "Heat wave",
+  "22": "Storm",
+  "32": "Mine disaster",
+  "34": "Road accident",
+  "31": "Industrial disaster",
+  "25": "Drought",
+  "33": "Pandemics",
+  "21": "Snow Storm",
+  "36": "Deforestation",
+  "19": "Rainfall"
+ },
+ "incidents": [
+  {
+   "id": 64504,
+   "title": "Fire at Ram Gaau, Rapti Sonari Rural Municipality-2",
+   "wards": [
+    2164
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.84765,
+     28.09534
+    ]
+   },
+   "createdOn": "2023-06-02T10:32:17.764099+05:45",
+   "modifiedOn": "2025-10-28T15:53:36.332145+05:45",
+   "titleNe": "\u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940, \u092c\u093e\u0901\u0915\u0947, \u0930\u093e\u092a\u094d\u0924\u0940\u0938\u094b\u0928\u093e\u0930\u0940-\u0968 \u092e\u093e \u0906\u0917\u0932\u093e\u0917\u0940",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2023-06-02T00:00:00+05:45",
+   "reportedOn": "2023-06-02T10:20:05+05:45",
+   "streetAddress": "Ram Gaau",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 60500,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 10,
+   "loss": 211946,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 76453,
+   "title": "Fire at Bhojpur Municipality-11",
+   "wards": [
+    317
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.08673681,
+     27.15730582
+    ]
+   },
+   "createdOn": "2025-01-24T10:33:07.304099+05:45",
+   "modifiedOn": "2025-10-28T15:48:41.298032+05:45",
+   "titleNe": "\u0915\u094b\u0936\u0940, \u092d\u094b\u091c\u092a\u0941\u0930, \u092d\u094b\u091c\u092a\u0941\u0930-\u0967\u0967 \u092e\u093e \u0906\u0917\u0932\u093e\u0917\u0940",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2025-01-23T00:00:00+05:45",
+   "reportedOn": "2025-01-24T12:15:13+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 72496,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 341637,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46998,
+   "title": "Fire at Buspark, Itahari Submetropolitan City-9",
+   "wards": [
+    4746
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.27973357,
+     26.65752618
+    ]
+   },
+   "createdOn": "2020-06-14T11:20:16.409538+05:45",
+   "modifiedOn": "2025-10-28T15:58:15.251979+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-06-14T00:00:00+05:45",
+   "reportedOn": "2020-06-14T11:01:26+05:45",
+   "streetAddress": "Buspark",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46998,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 46356,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40743,
+   "title": "Fire at Malarani Rural Municipality-3",
+   "wards": [
+    20
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.12607602,
+     28.06298704
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.105515+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.684913+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:11:22+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40743,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29145,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46106,
+   "title": "Fire at Pipariya, Bhimdatta Municipality-13",
+   "wards": [
+    6258
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     80.12227449,
+     28.93180473
+    ]
+   },
+   "createdOn": "2020-03-19T11:56:20.698296+05:45",
+   "modifiedOn": "2025-10-28T15:58:32.283810+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-03-18T00:00:00+05:45",
+   "reportedOn": "2020-03-19T12:46:51+05:45",
+   "streetAddress": "Pipariya",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46106,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 432407,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 45913,
+   "title": "Fire at Pipal Chok, Triyuga Municipality-11",
+   "wards": [
+    2782
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.70993158,
+     26.82610801
+    ]
+   },
+   "createdOn": "2020-02-28T04:40:36.965449+05:45",
+   "modifiedOn": "2025-10-28T15:58:36.391254+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-02-27T00:00:00+05:45",
+   "reportedOn": "2020-02-27T11:37:34+05:45",
+   "streetAddress": "Pipal Chok",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 45913,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 24172,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40742,
+   "title": "Fire at Madane Rural Municipality-7",
+   "wards": [
+    3203
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.09707203,
+     28.12627043
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.151956+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.700952+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:10:10+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40742,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 419088,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36797,
+   "title": "Fire at Balan Bihul Rural Municipality-5",
+   "wards": [
+    4459
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.54119525,
+     26.54926723
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:45.411036+05:45",
+   "modifiedOn": "2025-10-28T15:53:52.978268+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-02-08T00:00:00+05:45",
+   "reportedOn": "2018-02-09T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36797,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 32860,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 45912,
+   "title": "Fire at Chiyabagan, Dhankuta Municipality-1",
+   "wards": [
+    478
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.32127965,
+     27.03184217
+    ]
+   },
+   "createdOn": "2020-02-28T04:40:37.113202+05:45",
+   "modifiedOn": "2025-10-28T15:58:36.408709+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-02-26T00:00:00+05:45",
+   "reportedOn": "2020-02-27T11:36:35+05:45",
+   "streetAddress": "Chiyabagan",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 45912,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 24173,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 45891,
+   "title": "Thunderbolt at Shanti Toll, Barhadashi Rural Municipality-5",
+   "wards": [
+    6286
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.93235912,
+     26.55553353
+    ]
+   },
+   "createdOn": "2020-02-28T04:40:39.265977+05:45",
+   "modifiedOn": "2025-10-28T15:58:36.882697+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-02-24T00:00:00+05:45",
+   "reportedOn": "2020-02-25T16:49:44+05:45",
+   "streetAddress": "Shanti Toll",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 45891,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 432489,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 44918,
+   "title": "Fire at Dohali, Isma Rural Municipality-6",
+   "wards": [
+    3188
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.16792494,
+     28.14660566
+    ]
+   },
+   "createdOn": "2020-02-28T04:41:55.251638+05:45",
+   "modifiedOn": "2025-10-28T15:58:57.579068+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-11-02T00:00:00+05:45",
+   "reportedOn": "2019-11-03T11:32:03+05:45",
+   "streetAddress": "Dohali",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 44918,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 25152,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 44902,
+   "title": "Fire at Bhaisepati, Banepa Municipality-13",
+   "wards": [
+    6107
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.49453779,
+     27.64088751
+    ]
+   },
+   "createdOn": "2020-02-28T04:41:56.274252+05:45",
+   "modifiedOn": "2025-10-28T15:58:57.906325+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-10-30T00:00:00+05:45",
+   "reportedOn": "2019-10-31T11:21:05+05:45",
+   "streetAddress": "Bhaisepati",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 44902,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 432813,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38168,
+   "title": "Fire at Thuli Bheri Municipality-2",
+   "wards": [
+    5409
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.85321848,
+     28.90204758
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:38.643503+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.305911+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-06-02T00:00:00+05:45",
+   "reportedOn": "2018-06-04T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38168,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 31605,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38167,
+   "title": "Fire at Chandragiri Municipality-15",
+   "wards": [
+    3769
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.26965564,
+     27.68464113
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:38.681170+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.319353+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-06-02T00:00:00+05:45",
+   "reportedOn": "2018-06-04T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38167,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 421359,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43125,
+   "title": "Fire at Ghodaghodi Municipality-12",
+   "wards": [
+    5386
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     80.88638371,
+     28.61474637
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:44.764930+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.349634+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-06T00:00:00+05:45",
+   "reportedOn": "2019-06-07T13:32:17+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43125,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 26853,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43124,
+   "title": "Fire at Phidim Municipality-1",
+   "wards": [
+    1252
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.7825651,
+     27.13359746
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:44.833807+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.366516+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-06T00:00:00+05:45",
+   "reportedOn": "2019-06-07T13:31:17+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43124,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 433787,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43123,
+   "title": "Fire at Budhiganga Rural Municipality-2",
+   "wards": [
+    5903
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.26616132,
+     26.5175192
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:44.926684+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.383094+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-06T00:00:00+05:45",
+   "reportedOn": "2019-06-07T13:29:22+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43123,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 433788,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43120,
+   "title": "Fire at Bhamarpur, Loharpatti Municipality-7",
+   "wards": [
+    5936
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.86222719,
+     26.73021769
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:45.250058+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.439104+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-04T00:00:00+05:45",
+   "reportedOn": "2019-06-06T11:43:11+05:45",
+   "streetAddress": "Bhamarpur",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43120,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 26858,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36796,
+   "title": "Fire at Sarumarani Rural Municipality-2",
+   "wards": [
+    1398
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.80653604,
+     27.91473222
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:45.439989+05:45",
+   "modifiedOn": "2025-10-28T15:53:52.992981+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-02-07T00:00:00+05:45",
+   "reportedOn": "2018-02-09T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36796,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 32861,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36795,
+   "title": "Fire at Panchkhal Municipality-12",
+   "wards": [
+    6097
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.68074622,
+     27.60647486
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:45.488915+05:45",
+   "modifiedOn": "2025-10-28T15:53:53.008221+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-02-09T00:00:00+05:45",
+   "reportedOn": "2018-02-09T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36795,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 10,
+   "loss": 32862,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36211,
+   "title": "Fire at Patahrishanishchare Municipality-10",
+   "wards": [
+    5917
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.5491161,
+     26.65377465
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.553906+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.548965+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-08T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36211,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33402,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43119,
+   "title": "Fire at Karchauwa, Simraungadh Municipality-8",
+   "wards": [
+    6694
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.16600612,
+     26.89520548
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:45.308782+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.455224+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-05T00:00:00+05:45",
+   "reportedOn": "2019-06-06T11:42:02+05:45",
+   "streetAddress": "Karchauwa",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43119,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 26859,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36127,
+   "title": "Fire at Barah Municipality-9",
+   "wards": [
+    4773
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.06578925,
+     26.71161028
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:21.248123+05:45",
+   "modifiedOn": "2025-10-28T15:54:05.009858+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-11-22T00:00:00+05:45",
+   "reportedOn": "2017-11-23T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36127,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33481,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 244,
+   "title": "Thunderbolt at Gokulganga Rural Municipality-4",
+   "wards": [
+    5141
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.18811,
+     27.53685
+    ]
+   },
+   "createdOn": "2020-02-28T05:25:57.468090+05:45",
+   "modifiedOn": "2025-10-28T15:57:47.875297+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2015-04-16T00:00:00+05:45",
+   "reportedOn": "2016-05-03T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 244,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 45264,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43118,
+   "title": "Fire at Auraha, SakhuwaPrasauni Rural Municipality-1",
+   "wards": [
+    4927
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.85526876,
+     27.2086624
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:45.373281+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.473634+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-05T00:00:00+05:45",
+   "reportedOn": "2019-06-06T11:41:01+05:45",
+   "streetAddress": "Auraha",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43118,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 26860,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46,
+   "title": "Earthquake at Rhishing Rural Municipality-1",
+   "wards": [
+    2473
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.24996,
+     27.93572
+    ]
+   },
+   "createdOn": "2020-02-28T05:26:00.494051+05:45",
+   "modifiedOn": "2025-10-28T15:57:49.140980+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2015-04-25T00:00:00+05:45",
+   "reportedOn": "2016-02-15T06:52:44+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 8,
+   "loss": 45319,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46105,
+   "title": "Fire at Gadi, Bhimphedi Rural Municipality-6",
+   "wards": [
+    2320
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.1240659,
+     27.55846574
+    ]
+   },
+   "createdOn": "2020-03-19T11:56:20.835629+05:45",
+   "modifiedOn": "2025-10-28T15:58:32.302806+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-03-19T00:00:00+05:45",
+   "reportedOn": "2020-03-19T12:44:38+05:45",
+   "streetAddress": "Gadi",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46105,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 432408,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43117,
+   "title": "Fire at Narayanpur, Parsa Rural Municipality-3",
+   "wards": [
+    5562
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.65153154,
+     26.86262264
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:45.522568+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.490527+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-05T00:00:00+05:45",
+   "reportedOn": "2019-06-06T11:40:02+05:45",
+   "streetAddress": "Narayanpur",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43117,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 26861,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43093,
+   "title": "Wind storm at Buddhabhumi Municipality-8",
+   "wards": [
+    2060
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.97198407,
+     27.62775213
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:47.807945+05:45",
+   "modifiedOn": "2025-10-28T15:59:31.944246+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-06-02T00:00:00+05:45",
+   "reportedOn": "2019-06-04T11:15:45+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43093,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 26883,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 42099,
+   "title": "Thunderbolt at Jiri Municipality-3",
+   "wards": [
+    579
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.26365075,
+     27.61198162
+    ]
+   },
+   "createdOn": "2020-02-28T05:05:45.248506+05:45",
+   "modifiedOn": "2025-10-28T15:59:51.231492+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-03-31T00:00:00+05:45",
+   "reportedOn": "2019-04-02T11:32:29+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 42099,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 434218,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46042,
+   "title": "Thunderbolt at Doba, Gurbhakot Municipality-3",
+   "wards": [
+    2644
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.96001244,
+     28.41395736
+    ]
+   },
+   "createdOn": "2020-03-14T15:40:43.618350+05:45",
+   "modifiedOn": "2025-10-28T15:58:33.562361+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-03-13T00:00:00+05:45",
+   "reportedOn": "2020-03-15T11:33:51+05:45",
+   "streetAddress": "Doba",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46042,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 432434,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40744,
+   "title": "Fire at Banfikot Rural Municipality-7",
+   "wards": [
+    1509
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.43435356,
+     28.73998703
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.053934+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.668534+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:12:14+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40744,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29144,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38171,
+   "title": "Other at Bhojpur Municipality-1",
+   "wards": [
+    343
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.11098034,
+     27.23435419
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:38.525651+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.254381+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-06-03T00:00:00+05:45",
+   "reportedOn": "2018-06-04T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38171,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 45,
+   "loss": 421354,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38170,
+   "title": "Drowning at Mahottari Rural Municipality-3",
+   "wards": [
+    5996
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.81127419,
+     26.70358789
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:38.561795+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.269104+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-06-03T00:00:00+05:45",
+   "reportedOn": "2018-06-04T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38170,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 7,
+   "loss": 421356,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38169,
+   "title": "Fire at Madi Rural Municipality-4",
+   "wards": [
+    3864
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.0981209,
+     28.2369849
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:38.599520+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.285245+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-06-02T00:00:00+05:45",
+   "reportedOn": "2018-06-04T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38169,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 31604,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38166,
+   "title": "Epidemic at Ghorahi Submetropolitan City-5",
+   "wards": [
+    3932
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.44665,
+     27.9672
+    ]
+   },
+   "createdOn": "2020-02-28T05:14:38.540448+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.335955+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-05-30T00:00:00+05:45",
+   "reportedOn": "2018-06-03T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38166,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 9,
+   "loss": 421361,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38165,
+   "title": "Epidemic at Ghorahi Submetropolitan City-5",
+   "wards": [
+    3932
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.44665,
+     27.9672
+    ]
+   },
+   "createdOn": "2020-02-28T05:14:38.623354+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.353000+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-05-29T00:00:00+05:45",
+   "reportedOn": "2018-06-03T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38165,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 9,
+   "loss": 421362,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 38164,
+   "title": "Epidemic at Ghorahi Submetropolitan City-5",
+   "wards": [
+    3932
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.44665,
+     27.9672
+    ]
+   },
+   "createdOn": "2020-02-28T05:14:38.704952+05:45",
+   "modifiedOn": "2025-10-28T15:53:29.372682+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-05-28T00:00:00+05:45",
+   "reportedOn": "2018-06-03T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 38164,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 9,
+   "loss": 421363,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37774,
+   "title": "Thunderbolt at Barahapokhari Rural Municipality-1",
+   "wards": [
+    893
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.80530415,
+     26.97700845
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:55.976470+05:45",
+   "modifiedOn": "2025-10-28T15:53:36.374128+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-05-03T00:00:00+05:45",
+   "reportedOn": "2018-05-06T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37774,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 421710,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 64498,
+   "title": "Fire at Ghorahi Submetropolitan City-15",
+   "wards": [
+    3986
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.48056199,
+     28.0339106
+    ]
+   },
+   "createdOn": "2023-06-01T16:32:18.816627+05:45",
+   "modifiedOn": "2025-10-28T15:53:36.558796+05:45",
+   "titleNe": "\u0932\u0941\u092e\u094d\u092c\u093f\u0928\u0940, \u0926\u093e\u0919, \u0918\u094b\u0930\u093e\u0939\u0940-\u0967\u096b \u092e\u093e \u0906\u0917\u0932\u093e\u0917\u0940",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2023-06-01T00:00:00+05:45",
+   "reportedOn": "2023-06-01T16:23:52+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 60490,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 10,
+   "loss": 211940,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37754,
+   "title": "Fire at Chhipaharmai Rural Municipality-3",
+   "wards": [
+    4919
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.66972028,
+     27.04941719
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:56.657227+05:45",
+   "modifiedOn": "2025-10-28T15:53:36.670317+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-05-03T00:00:00+05:45",
+   "reportedOn": "2018-05-03T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37754,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 31987,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 45881,
+   "title": "Fire at Pidari, Haripur Municipality-9",
+   "wards": [
+    5645
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.54821559,
+     26.99761604
+    ]
+   },
+   "createdOn": "2020-02-28T04:40:40.233079+05:45",
+   "modifiedOn": "2025-10-28T15:58:37.119635+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-02-23T00:00:00+05:45",
+   "reportedOn": "2020-02-24T11:47:50+05:45",
+   "streetAddress": "Pidari",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 45881,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 432493,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40739,
+   "title": "Fire at Simraungadh Municipality-5",
+   "wards": [
+    6767
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.13780686,
+     26.90268634
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.281132+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.753760+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:07:33+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40739,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29149,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40738,
+   "title": "Animal Incidents at Kanchanrup Municipality-12",
+   "wards": [
+    4382
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.87764178,
+     26.67352395
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.321419+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.768367+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:06:38+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40738,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 2,
+   "loss": 29150,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40737,
+   "title": "Animal Incidents at Bardibas Municipality-4",
+   "wards": [
+    5961
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.88097946,
+     27.04202777
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.373091+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.785494+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:05:35+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40737,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 2,
+   "loss": 29151,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40736,
+   "title": "Fire at Siraha Municipality-12",
+   "wards": [
+    4569
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.21340912,
+     26.6857373
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.427245+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.799816+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:04:12+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40736,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 419090,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40735,
+   "title": "Fire at Lahan Municipality-12",
+   "wards": [
+    4629
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.45169597,
+     26.72382226
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.484793+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.816339+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:03:20+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40735,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29153,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40734,
+   "title": "Fire at Bhokraha Rural Municipality-6",
+   "wards": [
+    4763
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.0923833,
+     26.5813631
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.538723+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.830765+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:02:27+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40734,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29154,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40733,
+   "title": "Fire at Chichila Rural Municipality-2",
+   "wards": [
+    1673
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.1895673,
+     27.47019998
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.594416+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.844580+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:01:20+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40733,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29155,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40732,
+   "title": "Fire at Damak Municipality-3",
+   "wards": [
+    6320
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.67575763,
+     26.70665856
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.643128+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.859136+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-26T00:00:00+05:45",
+   "reportedOn": "2018-12-27T13:00:17+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40732,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29156,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40731,
+   "title": "Fire at Mangalsen Municipality-8",
+   "wards": [
+    2586
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.29108258,
+     29.12867904
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.700244+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.874441+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:29:11+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40731,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29157,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40729,
+   "title": "Fire at Airawati Rural Municipality-3",
+   "wards": [
+    1384
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.89689933,
+     27.98652203
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.802146+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.910418+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:27:09+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40729,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29159,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40728,
+   "title": "Fire at Birendranagar Municipality-8",
+   "wards": [
+    2704
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.62733162,
+     28.59072128
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.851986+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.925755+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:25:58+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40728,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 419092,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40727,
+   "title": "Animal Incidents at Barahtal Rural Municipality-10",
+   "wards": [
+    2622
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.55193789,
+     28.64460451
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:16.899638+05:45",
+   "modifiedOn": "2025-10-28T15:52:43.941152+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-24T00:00:00+05:45",
+   "reportedOn": "2019-01-04T13:02:08+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40727,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 2,
+   "loss": 419093,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37640,
+   "title": "Fire at Panchakhapan Municipality-2",
+   "wards": [
+    1644
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.30549474,
+     27.3745502
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:01.896634+05:45",
+   "modifiedOn": "2025-10-28T15:53:38.478190+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-04-23T00:00:00+05:45",
+   "reportedOn": "2018-04-24T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37640,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 421794,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37865,
+   "title": "Drowning at Agnisair Krishna Savaran Rural Municipality-2",
+   "wards": [
+    4469
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.76994074,
+     26.62885411
+    ]
+   },
+   "createdOn": "2020-02-28T05:09:52.039907+05:45",
+   "modifiedOn": "2025-10-28T15:53:34.758695+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-05-10T00:00:00+05:45",
+   "reportedOn": "2018-05-11T09:45:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37865,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 7,
+   "loss": 421647,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37391,
+   "title": "Thunderbolt at Golanjor Rural Municipality-3",
+   "wards": [
+    2815
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.07229712,
+     27.26249119
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:12.434425+05:45",
+   "modifiedOn": "2025-10-28T15:53:42.702589+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-04-04T00:00:00+05:45",
+   "reportedOn": "2018-04-05T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37391,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 421984,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37358,
+   "title": "Fire at Chhinnamasta Rural Municipality-1",
+   "wards": [
+    4367
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.74576198,
+     26.49136042
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:14.092371+05:45",
+   "modifiedOn": "2025-10-28T15:53:43.471066+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-04-01T00:00:00+05:45",
+   "reportedOn": "2018-04-02T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37358,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 32340,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37194,
+   "title": "Fire at Kepilasagadhi Rural Municipality-4",
+   "wards": [
+    891
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.83299758,
+     27.32865119
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:24.396490+05:45",
+   "modifiedOn": "2025-10-28T15:53:46.306540+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-03-18T00:00:00+05:45",
+   "reportedOn": "2018-03-19T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37194,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 422109,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 37045,
+   "title": "Fire at Thori-1, Thori Rural Municipality-5",
+   "wards": [
+    4951
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.73056,
+     27.22317
+    ]
+   },
+   "createdOn": "2020-08-13T16:28:23.270988+05:45",
+   "modifiedOn": "2025-10-28T15:53:48.748433+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-03-07T00:00:00+05:45",
+   "reportedOn": "2018-03-09T00:00:00+05:45",
+   "streetAddress": "Thori-1",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 37045,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 84035,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36794,
+   "title": "Fire at Airawati Rural Municipality-4",
+   "wards": [
+    1363
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.85453826,
+     28.01803466
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:45.529520+05:45",
+   "modifiedOn": "2025-10-28T15:53:53.026451+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-02-08T00:00:00+05:45",
+   "reportedOn": "2018-02-09T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36794,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 422320,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36623,
+   "title": "Fire at Kalika Municipality-3",
+   "wards": [
+    2297
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.51562438,
+     27.67625344
+    ]
+   },
+   "createdOn": "2020-02-28T05:10:57.233298+05:45",
+   "modifiedOn": "2025-10-28T15:53:56.293839+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-01-17T00:00:00+05:45",
+   "reportedOn": "2018-01-19T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36623,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 422439,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36236,
+   "title": "Fire at Pathibhara Yangwarak Rural Municipality-5",
+   "wards": [
+    1760
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.77821658,
+     27.2849388
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:16.418059+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.081455+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-12T00:00:00+05:45",
+   "reportedOn": "2017-12-13T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36236,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33378,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36217,
+   "title": "Fire at Suryodaya Municipality-7",
+   "wards": [
+    3310
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     88.07110942,
+     26.85919137
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.214624+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.452730+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-09T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36217,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 422756,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36216,
+   "title": "Fire at Khumbupasanglahmu Rural Municipality-2",
+   "wards": [
+    1707
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.71833058,
+     27.68485239
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.279129+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.470530+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-09T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36216,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 422757,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36215,
+   "title": "Fire at Shivaraj Municipality-3",
+   "wards": [
+    2046
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.88975358,
+     27.68404766
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.335478+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.486948+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-08T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36215,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33398,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36214,
+   "title": "Fire at Gharapjhong Rural Municipality-3",
+   "wards": [
+    5074
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.65654001,
+     28.80830685
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.388197+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.503714+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-08T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36214,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33399,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36213,
+   "title": "Fire at Rapti Rural Municipality-3",
+   "wards": [
+    4012
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.70866602,
+     27.83432657
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.441946+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.517905+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-10T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36213,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 422758,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36212,
+   "title": "Fire at Khotehang Rural Municipality-8",
+   "wards": [
+    933
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.80473961,
+     27.03766842
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.498290+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.533298+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-09T00:00:00+05:45",
+   "reportedOn": "2017-12-10T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36212,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33401,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 45876,
+   "title": "Fire at Charali, Mechinagar Municipality-13",
+   "wards": [
+    6326
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     88.0559474,
+     26.63954531
+    ]
+   },
+   "createdOn": "2020-02-28T04:40:40.697824+05:45",
+   "modifiedOn": "2025-10-28T15:58:37.233557+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-02-23T00:00:00+05:45",
+   "reportedOn": "2020-02-23T17:21:05+05:45",
+   "streetAddress": "Charali",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 45876,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 24209,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 42098,
+   "title": "Fire at Molung Rural Municipality-2",
+   "wards": [
+    1148
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.46455342,
+     27.34248869
+    ]
+   },
+   "createdOn": "2020-02-28T05:05:45.294204+05:45",
+   "modifiedOn": "2025-10-28T15:59:51.248978+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-04-01T00:00:00+05:45",
+   "reportedOn": "2019-04-02T11:30:17+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 42098,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 434219,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36210,
+   "title": "Fire at Tribeni Rural Municipality-5",
+   "wards": [
+    5222
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.44873333,
+     28.32008429
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.601424+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.563505+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-07T00:00:00+05:45",
+   "reportedOn": "2017-12-08T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36210,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33403,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36208,
+   "title": "Fire at Chainpur Municipality-9",
+   "wards": [
+    1679
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.29866317,
+     27.26233172
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.669493+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.594237+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-07T00:00:00+05:45",
+   "reportedOn": "2017-12-08T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36208,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33404,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36207,
+   "title": "Fire at Mayadevi Rural Municipality-3",
+   "wards": [
+    4226
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.36086979,
+     27.52263838
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.726393+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.611080+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-07T00:00:00+05:45",
+   "reportedOn": "2017-12-08T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36207,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33405,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 36206,
+   "title": "Fire at Khajura Rural Municipality-8",
+   "wards": [
+    2153
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.58258084,
+     28.16547355
+    ]
+   },
+   "createdOn": "2020-02-28T05:11:17.782705+05:45",
+   "modifiedOn": "2025-10-28T15:54:03.626923+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2017-12-06T00:00:00+05:45",
+   "reportedOn": "2017-12-08T00:00:00+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 36206,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 33406,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 58067,
+   "title": "Fire at NAYAGAU, Baudikali Rural Municipality-4",
+   "wards": [
+    3518
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.03363104,
+     27.79862746
+    ]
+   },
+   "createdOn": "2022-02-11T12:32:14.027619+05:45",
+   "modifiedOn": "2025-10-28T15:55:55.509863+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2022-02-10T00:00:00+05:45",
+   "reportedOn": "2022-02-11T11:17:53+05:45",
+   "streetAddress": "NAYAGAU",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 54026,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 144596,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 58063,
+   "title": "Fire at thana, Badigad Rural Municipality-1",
+   "wards": [
+    5010
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.28470797,
+     28.22097961
+    ]
+   },
+   "createdOn": "2022-02-11T12:16:12.772181+05:45",
+   "modifiedOn": "2025-10-28T15:55:55.559033+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2022-02-10T00:00:00+05:45",
+   "reportedOn": "2022-02-11T11:13:51+05:45",
+   "streetAddress": "thana",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 54024,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 144592,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 64469,
+   "title": "Fire at Bani, Shuklaphanta National Park National Park-99",
+   "wards": [
+    6266
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     80.31147,
+     28.84298
+    ]
+   },
+   "createdOn": "2023-05-30T16:32:18.690747+05:45",
+   "modifiedOn": "2025-10-28T15:53:37.161724+05:45",
+   "titleNe": "\u0938\u0941\u0926\u0941\u0930\u092a\u0936\u094d\u091a\u093f\u092e, \u0915\u0928\u094d\u091a\u0928\u092a\u0941\u0930, \u0936\u0941\u0915\u094d\u0932\u093e\u092b\u093e\u0901\u091f\u093e \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u093f\u092f \u0928\u093f\u0915\u0941\u0928\u094d\u091c-\u096f\u096f \u092e\u093e \u0906\u0917\u0932\u093e\u0917\u0940",
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2023-05-30T00:00:00+05:45",
+   "reportedOn": "2023-05-30T16:15:59+05:45",
+   "streetAddress": "Bani",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 60462,
+   "dataSource": "drr_api",
+   "source": "other",
+   "event": null,
+   "hazard": 10,
+   "loss": 211807,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 45857,
+   "title": "Fire at Sukuradun, Dhorpatan Municipality-9",
+   "wards": [
+    5070
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     83.05274166,
+     28.44286342
+    ]
+   },
+   "createdOn": "2020-02-28T04:40:42.447601+05:45",
+   "modifiedOn": "2025-10-28T15:58:37.608675+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-02-20T00:00:00+05:45",
+   "reportedOn": "2020-02-20T18:49:17+05:45",
+   "streetAddress": "Sukuradun",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 45857,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 432503,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40723,
+   "title": "Fire at Kathmandu Metropolitan City-26",
+   "wards": [
+    3730
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.31658324,
+     27.72520205
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.186736+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.011263+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:20:40+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40723,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 419096,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40705,
+   "title": "Fire at Babai Rural Municipality-7",
+   "wards": [
+    3967
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     82.07431854,
+     28.12351134
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:18.322612+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.309201+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-23T00:00:00+05:45",
+   "reportedOn": "2018-12-24T14:42:21+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40705,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 419103,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46864,
+   "title": "Fire at Gaidakot Municipality-13",
+   "wards": [
+    3500
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.28254783,
+     27.67995259
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:09.770087+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.056471+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T11:08:50+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46864,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 432130,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46863,
+   "title": "Wind storm at Palase, Raksirang Rural Municipality-3",
+   "wards": [
+    2378
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.86624837,
+     27.54160083
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:09.934856+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.073823+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T11:07:50+05:45",
+   "streetAddress": "Palase",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46863,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 432131,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46862,
+   "title": "Wind storm at Chainpur, Raksirang Rural Municipality-5",
+   "wards": [
+    2377
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.83840568,
+     27.56332983
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:10.084543+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.091073+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T11:06:06+05:45",
+   "streetAddress": "Chainpur",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46862,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 432132,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 44866,
+   "title": "Fire at Chainpur, JayaPrithivi Municipality-10",
+   "wards": [
+    179
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     81.18682457,
+     29.56765286
+    ]
+   },
+   "createdOn": "2020-02-28T04:41:58.984909+05:45",
+   "modifiedOn": "2025-10-28T15:58:58.664366+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-10-27T00:00:00+05:45",
+   "reportedOn": "2019-10-28T17:53:28+05:45",
+   "streetAddress": "Chainpur",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 44866,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 25204,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40721,
+   "title": "Fire at Jitpur Simara Submetropolitan City-5",
+   "wards": [
+    6689
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.97460921,
+     27.13312181
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.345232+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.043290+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:14:07+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40721,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29167,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40720,
+   "title": "Fire at Karaiyamai Rural Municipality-7",
+   "wards": [
+    6768
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.12027242,
+     27.04499398
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.421064+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.058772+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:13:17+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40720,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29168,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40719,
+   "title": "Fire at Simraungadh Municipality-4",
+   "wards": [
+    6775
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.11931908,
+     26.90415328
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.468455+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.073504+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:12:11+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40719,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29169,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 43026,
+   "title": "Fire at Cyau Cyau, Bakaiya Rural Municipality-9",
+   "wards": [
+    2382
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.29262916,
+     27.39974781
+    ]
+   },
+   "createdOn": "2020-02-28T05:04:52.827960+05:45",
+   "modifiedOn": "2025-10-28T15:59:33.479536+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-05-30T00:00:00+05:45",
+   "reportedOn": "2019-05-31T14:39:01+05:45",
+   "streetAddress": "Cyau Cyau",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 43026,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 26949,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40718,
+   "title": "Fire at Pauwadungma Rural Municipality-4",
+   "wards": [
+    316
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.12781367,
+     27.11406314
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.512819+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.088748+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:11:19+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40718,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29170,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40717,
+   "title": "Fire at Birtamod Municipality-1",
+   "wards": [
+    6289
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.98190899,
+     26.64611192
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.556541+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.103620+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-25T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:10:07+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40717,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29171,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46861,
+   "title": "Thunderbolt at Kalikatar, Kailash Rural Municipality-3",
+   "wards": [
+    2343
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     84.94841043,
+     27.59421944
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:10.228818+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.107303+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T11:04:57+05:45",
+   "streetAddress": "Kalikatar",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46861,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 23,
+   "loss": 432133,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46860,
+   "title": "Fire at Barahathawa Municipality-4",
+   "wards": [
+    5514
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.40334931,
+     27.01535221
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:10.394269+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.125128+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T11:03:30+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46860,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 46225,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46859,
+   "title": "Wind storm at Shivasataxi Municipality-11",
+   "wards": [
+    6409
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.81850673,
+     26.66298418
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:10.555230+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.141266+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T11:02:24+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46859,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 46226,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46857,
+   "title": "Wind storm at Champadevi Rural Municipality-6",
+   "wards": [
+    1191
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.29128758,
+     27.3324285
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:10.850672+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.183231+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T10:56:53+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46857,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 432134,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46856,
+   "title": "Fire at Subameshwor, Suryabinayak Municipality-5",
+   "wards": [
+    2420
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.40610191,
+     27.66539467
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:11.048528+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.199252+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-26T00:00:00+05:45",
+   "reportedOn": "2020-05-27T10:55:42+05:45",
+   "streetAddress": "Subameshwor",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46856,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 46229,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46855,
+   "title": "Wind storm at Ratnanagar, Chakraghatta Rural Municipality-1",
+   "wards": [
+    5609
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     85.50153583,
+     26.91911882
+    ]
+   },
+   "createdOn": "2020-05-27T11:20:11.170933+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.214166+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-25T00:00:00+05:45",
+   "reportedOn": "2020-05-27T10:54:46+05:45",
+   "streetAddress": "Ratnanagar",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46855,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 46230,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 42097,
+   "title": "Fire at Hanumannagar Kankalini Municipality-1",
+   "wards": [
+    4363
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     86.92328845,
+     26.54863599
+    ]
+   },
+   "createdOn": "2020-02-28T05:05:45.335766+05:45",
+   "modifiedOn": "2025-10-28T15:59:51.265010+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2019-04-01T00:00:00+05:45",
+   "reportedOn": "2019-04-02T11:28:28+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 42097,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 27862,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 46854,
+   "title": "Wind storm at Patahrishanishchare Municipality-6",
+   "wards": [
+    5837
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.55723114,
+     26.57529106
+    ]
+   },
+   "createdOn": "2020-05-27T11:00:18.403015+05:45",
+   "modifiedOn": "2025-10-28T15:58:18.232265+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2020-05-25T00:00:00+05:45",
+   "reportedOn": "2020-05-27T10:53:26+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 46854,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 24,
+   "loss": 46217,
+   "createdBy": null,
+   "updatedBy": null
+  },
+  {
+   "id": 40716,
+   "title": "Fire at Aathrai Tribeni Rural Municipality-2",
+   "wards": [
+    1791
+   ],
+   "point": {
+    "type": "Point",
+    "coordinates": [
+     87.66144225,
+     27.30636443
+    ]
+   },
+   "createdOn": "2020-02-28T05:07:17.602575+05:45",
+   "modifiedOn": "2025-10-28T15:52:44.117683+05:45",
+   "titleNe": null,
+   "description": null,
+   "cause": null,
+   "verified": true,
+   "verificationMessage": null,
+   "approved": true,
+   "polygon": null,
+   "incidentOn": "2018-12-24T00:00:00+05:45",
+   "reportedOn": "2018-12-26T12:09:24+05:45",
+   "streetAddress": "",
+   "detail": null,
+   "needFollowup": false,
+   "region": null,
+   "regionId": null,
+   "dataSourceId": 40716,
+   "dataSource": "drr_api",
+   "source": "nepal_police",
+   "event": null,
+   "hazard": 10,
+   "loss": 29172,
+   "createdBy": null,
+   "updatedBy": null
+  }
+ ]
+}
