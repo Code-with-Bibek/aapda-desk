@@ -39,8 +39,9 @@ Endpoints: `/api/state`, `/api/briefing?lang=en|ne`, `/api/replay`,
 
 ```bash
 python3 -m unittest discover -s tests -v
-# 18 tests: normalisation, haversine, dedup (incl. real Halesi duplicates),
-# scoring, geo-matching, briefing (EN + NE). All pass (2026-12-11).
+# 27 tests: normalisation, haversine, dedup (incl. real Halesi duplicates),
+# scoring, geo-matching, briefing (EN + NE), plus December 2026 deep
+# audit regressions. All pass.
 ```
 
 ## Eval (measured, honest)
@@ -74,7 +75,8 @@ python3 -m unittest discover -s tests -v
 | `aapda.py` | Core pipeline: normalize, dedup, geo-match, score, briefing |
 | `server.py` | Stdlib HTTP server + API + cache/fallback |
 | `static/index.html` | The desk UI (queue, Leaflet map, evidence panel, briefing) |
-| `tests/test_pipeline.py` | 18 unit tests |
+| `tests/test_pipeline.py` | 18 pipeline unit tests |
+| `tests/test_audit.py` | 9 deep audit regression tests |
 | `eval/dedup_eval.md` | Measured dedup eval |
 | `data/bipad_500.json` | 500 real BIPAD incidents (sample/fallback) |
 | `data/replay_hazards.json` | 300 real flood/landslide/heavy-rain incidents for replay |
@@ -90,3 +92,27 @@ python3 -m unittest discover -s tests -v
   ships first; LLM only polishes wording, never decides facts.
 - SMS alerting (design only, no live send — honestly mocked in the report).
 - GitHub publish (build verified here; publish is a separate approved step).
+
+## December 2026 deep audit fixes
+
+A line by line audit reproduced and fixed real bugs, each pinned by a
+regression test in `tests/test_audit.py`. The dedup eval is unchanged:
+500 real incidents still give 494 clusters and 3 multi-report clusters.
+
+- Nepali-only titles normalised to an empty dedup key, so they could
+  never deduplicate. Devanagari text and its vowel signs now survive
+  normalisation, while Latin accents are still stripped.
+- A timestamp without a timezone crashed scoring for the whole desk.
+  Naive timestamps are now read as Nepal time (UTC+05:45).
+- One malformed record (text coordinates, coordinates off the planet,
+  a string loss, a "false" verified flag) could crash or corrupt the
+  pipeline. Records are now cleaned or dropped individually.
+- The earthquake match window truncated to whole days, so a quake
+  14 days and 23 hours away passed a 14 day window. It is exact now.
+- `/api/replay` crashed on bad query parameters; it now returns a
+  clean 400. Replay incidents also show their real verified status
+  instead of always claiming verified, and a failed NASA rainfall
+  lookup is no longer cached forever.
+- API values interpolated into the page are now all HTML-escaped,
+  including numeric fields, so a hostile feed value cannot inject
+  markup into the desk UI.

@@ -6,7 +6,7 @@ Every function is pure and testable. Jensen can explain each one to judges.
 import math
 import re
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 # ---------------------------------------------------------------------------
 # Hazard knowledge (from BIPAD /api/v1/hazard/, fetched live 2026-12-11)
@@ -70,25 +70,58 @@ def hazard_info(hazard_id):
 # Normalisation
 # ---------------------------------------------------------------------------
 def normalize_place(text):
-    """Lowercase, strip accents/punctuation, collapse spaces. For dedup keys."""
+    """Lowercase, strip Latin accents/punctuation, collapse spaces.
+
+    Devanagari (and other scripts) must survive: the old version kept
+    only [a-z0-9 ], so a Nepali-only title normalised to "" and could
+    never deduplicate. Combining marks are dropped only after an
+    ASCII base letter (cafe + accent -> cafe); Devanagari vowel signs
+    are combining marks too, and dropping them would mangle the word.
+    """
     if not text:
         return ""
-    text = unicodedata.normalize("NFKD", text)
-    text = "".join(c for c in text if not unicodedata.combining(c))
-    text = text.lower()
-    text = re.sub(r"[^a-z0-9 ]", " ", text)
+    text = unicodedata.normalize("NFKD", str(text))
+    kept = []
+    for i, c in enumerate(text):
+        if unicodedata.combining(c) and i and text[i - 1].isascii() \
+                and text[i - 1].isalpha():
+            continue
+        kept.append(c)
+    text = unicodedata.normalize("NFC", "".join(kept)).lower()
+    # Keep letters, digits and combining marks (Devanagari vowel signs
+    # are marks, and a plain \w class would strip them back out).
+    text = "".join(
+        c if c == " " or c.isalnum()
+        or unicodedata.category(c).startswith("M") else " "
+        for c in text)
     return re.sub(r"\s+", " ", text).strip()
 
 def place_tokens(text):
     return set(normalize_place(text).split())
 
+NEPAL_TZ = timezone(timedelta(hours=5, minutes=45))
+
+
 def parse_iso(s):
-    if not s:
+    """Parse an ISO timestamp. Naive values are read as Nepal time.
+
+    BIPAD sends +05:45 offsets, but a naive timestamp used to crash
+    score_cluster and dedup with "can't subtract offset-naive and
+    offset-aware datetimes", taking the whole pipeline down for one
+    record. Assuming local Nepal time keeps it usable and honest.
+    """
+    if not s or not isinstance(s, str):
         return None
+    text = s.strip()
+    if text.endswith(("Z", "z")):
+        text = text[:-1] + "+00:00"
     try:
-        return datetime.fromisoformat(s.replace("Z", "+00:00"))
+        parsed = datetime.fromisoformat(text)
     except ValueError:
         return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=NEPAL_TZ)
+    return parsed
 
 def haversine_km(lat1, lon1, lat2, lon2):
     """Great-circle distance in km."""
@@ -97,44 +130,74 @@ def haversine_km(lat1, lon1, lat2, lon2):
     dphi = math.radians(lat2 - lat1)
     dlmb = math.radians(lon2 - lon1)
     a = math.sin(dphi / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dlmb / 2) ** 2
-    return 2 * r * math.asin(math.sqrt(a))
+    return 2 * r * math.asin(math.sqrt(min(1.0, max(0.0, a))))
+
+def _clean_number(value):
+    """Float for a real finite number (or numeric string), else None."""
+    if isinstance(value, bool) or value is None:
+        return None
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return number if math.isfinite(number) else None
+
+
+def _clean_loss(value):
+    number = _clean_number(value)
+    return number if number is not None and number >= 0 else None
+
+
+def _clean_verified(value):
+    if isinstance(value, str):
+        return value.strip().lower() in ("true", "yes", "1")
+    return bool(value)
+
 
 def normalize_incident(raw, hazards=None):
     """Turn one raw BIPAD incident dict into the app's incident record.
 
-    Returns None if the record has no usable location or date.
+    Returns None if the record has no usable location or date. One
+    malformed record must never crash the pipeline for the other 499:
+    non-numeric or out-of-range coordinates, a string loss, or a
+    "false" verified flag are all cleaned or dropped here.
     """
-    hazards = hazards or {}
-    point = raw.get("point") or {}
-    coords = point.get("coordinates") or []
-    if len(coords) != 2:
+    if not isinstance(raw, dict):
         return None
-    lon, lat = coords
-    if lat is None or lon is None:
+    hazards = hazards or {}
+    point = raw.get("point") if isinstance(raw.get("point"), dict) else {}
+    coords = point.get("coordinates") or []
+    if not isinstance(coords, (list, tuple)) or len(coords) != 2:
+        return None
+    lon = _clean_number(coords[0])
+    lat = _clean_number(coords[1])
+    if lat is None or lon is None or not -90 <= lat <= 90 \
+            or not -180 <= lon <= 180:
         return None
     when = parse_iso(raw.get("incidentOn") or raw.get("reportedOn"))
     if when is None:
         return None
     hid = raw.get("hazard")
     name_en, name_ne, severity = hazard_info(hid)
-    title = raw.get("title") or ""
+    title = raw.get("title") if isinstance(raw.get("title"), str) else ""
+    street = raw.get("streetAddress")
     return {
         "id": raw.get("id"),
         "source": "BIPAD",
         "source_id": raw.get("dataSourceId"),
         "reported_by": raw.get("source"),
         "title": title,
-        "title_ne": raw.get("titleNe") or "",
-        "place": raw.get("streetAddress") or title,
+        "title_ne": raw.get("titleNe") if isinstance(raw.get("titleNe"), str) else "",
+        "place": street if isinstance(street, str) and street else title,
         "hazard_id": hid,
         "hazard_en": name_en,
         "hazard_ne": name_ne,
         "severity": severity,
-        "lat": float(lat),
-        "lon": float(lon),
+        "lat": lat,
+        "lon": lon,
         "incident_on": when.isoformat(),
-        "verified": bool(raw.get("verified")),
-        "loss_npr": raw.get("loss"),
+        "verified": _clean_verified(raw.get("verified")),
+        "loss_npr": _clean_loss(raw.get("loss")),
         "place_key": normalize_place(title),
     }
 
@@ -158,6 +221,7 @@ def _place_tokens(inc):
     """
     toks = set(inc["place_key"].split())
     toks -= {w.lower() for w in inc["hazard_en"].split()}
+    toks -= set(normalize_place(inc.get("hazard_ne", "")).split())
     toks -= GENERIC_PLACE_WORDS
     return toks
 
@@ -201,7 +265,10 @@ def deduplicate(incidents):
     Clusters are sorted by canonical incident date, newest first.
     """
     clusters = []
-    for inc in sorted(incidents, key=lambda x: x["incident_on"]):
+    # Sort by parsed instant, not string: mixed offsets (+05:45 vs
+    # +00:00) make string order differ from chronological order.
+    for inc in sorted(incidents,
+                      key=lambda x: parse_iso(x["incident_on"]) or x["incident_on"]):
         placed = False
         for c in clusters:
             if is_duplicate(c["canonical"], inc):
@@ -223,8 +290,12 @@ def deduplicate(incidents):
     for c in clusters:
         verified = [m for m in c["members"] if m["verified"]]
         if verified:
-            c["canonical"] = min(verified, key=lambda x: x["incident_on"])
-    clusters.sort(key=lambda c: c["canonical"]["incident_on"], reverse=True)
+            c["canonical"] = min(
+                verified,
+                key=lambda x: parse_iso(x["incident_on"]) or x["incident_on"])
+    clusters.sort(
+        key=lambda c: parse_iso(c["canonical"]["incident_on"])
+        or c["canonical"]["incident_on"], reverse=True)
     return clusters
 
 # ---------------------------------------------------------------------------
@@ -235,13 +306,18 @@ def nearest_quake(incident, quakes, max_km=150.0, max_days=14):
     t = parse_iso(incident["incident_on"])
     best = None
     for q in quakes:
-        if q.get("lat") is None or q.get("lon") is None:
+        qlat, qlon = _clean_number(q.get("lat")), _clean_number(q.get("lon"))
+        if qlat is None or qlon is None or not -90 <= qlat <= 90 \
+                or not -180 <= qlon <= 180:
             continue
-        d = haversine_km(incident["lat"], incident["lon"], q["lat"], q["lon"])
+        d = haversine_km(incident["lat"], incident["lon"], qlat, qlon)
         if d > max_km:
             continue
         qt = parse_iso(q.get("time"))
-        if t is not None and qt is not None and abs((qt - t).days) > max_days:
+        # Exact elapsed time: .days truncates, so 14 days 23 hours
+        # used to pass a 14 day window.
+        if t is not None and qt is not None and \
+                abs(qt - t) > timedelta(days=max_days):
             continue
         if best is None or d < best["distance_km"]:
             best = {"quake": q, "distance_km": round(d, 1)}
@@ -272,9 +348,9 @@ def score_cluster(cluster, rainfall_mm_7d=None, now=None):
     age_days = max(0.0, (now - t).total_seconds() / 86400.0) if t else 30.0
     breakdown["recency"] = round(max(0.0, 20.0 * (1 - age_days / 30.0)), 1)
     breakdown["verified"] = 10 if canon["verified"] else 0
-    loss = canon.get("loss_npr") or 0
+    loss = _clean_loss(canon.get("loss_npr")) or 0
     breakdown["loss"] = 10 if loss >= 500000 else (6 if loss >= 100000 else (3 if loss > 0 else 0))
-    rain = rainfall_mm_7d or 0
+    rain = _clean_number(rainfall_mm_7d) or 0
     breakdown["rainfall"] = 5 if rain >= 50 else (3 if rain >= 20 else (1 if rain >= 5 else 0))
     total = round(min(100, sum(breakdown.values())), 1)
     return total, breakdown
@@ -312,8 +388,11 @@ def build_briefing(clusters, quakes, rainfall_by_cluster, lang="en", now=None,
                       % (len(c["members"]), "; ".join(c["reasons"][:1])))
         q = nearest_quake(canon, quakes)
         if q:
-            ev.append("USGS earthquake M%.1f, %s, %.0f km away"
-                      % (q["quake"]["mag"], q["quake"]["place"], q["distance_km"]))
+            mag = _clean_number(q["quake"].get("mag"))
+            ev.append("USGS earthquake %s, %s, %.0f km away"
+                      % ("M%.1f" % mag if mag is not None else "magnitude unknown",
+                         q["quake"].get("place") or "place unknown",
+                         q["distance_km"]))
         if rain is not None:
             ev.append("NASA POWER rainfall last 7 days at this location: %.1f mm" % rain)
         lines.append({

@@ -89,6 +89,10 @@ def fetch_nasa_rainfall(lat, lon, end_date, days=7):
         total = round(sum(vals), 1) if vals else None
     except Exception:
         total = None
+    if total is None:
+        # Do not cache failures: a transient NASA outage used to pin
+        # "no rainfall" for that place and date forever.
+        return None
     cache[key] = total
     try:
         _save_json_file(WEATHER_CACHE, cache)
@@ -220,6 +224,25 @@ def load_state(force_live=False):
     return _state
 
 
+def parse_replay_params(qs):
+    """Validate /api/replay query params. Returns (start, days) or raises
+    ValueError with a client-facing message (no traceback, no 500)."""
+    start = qs.get("start", ["2015-07-03"])[0]
+    try:
+        start_date = datetime.strptime(start, "%Y-%m-%d").date()
+    except (TypeError, ValueError):
+        raise ValueError("start must be a real date, YYYY-MM-DD") from None
+    if start_date.isoformat() != start:
+        raise ValueError("start must be a real date, YYYY-MM-DD")
+    try:
+        days = int(qs.get("days", ["5"])[0])
+    except (TypeError, ValueError):
+        raise ValueError("days must be a whole number") from None
+    if not 1 <= days <= 366:
+        raise ValueError("days must be between 1 and 366")
+    return start, days
+
+
 def public_state(state):
     return {k: v for k, v in state.items() if not k.startswith("_")}
 
@@ -260,6 +283,9 @@ class Handler(SimpleHTTPRequestHandler):
             })
         elif parsed.path == "/api/briefing":
             lang = qs.get("lang", ["en"])[0]
+            if lang not in ("en", "ne"):
+                self._json({"error": "lang must be en or ne"}, code=400)
+                return
             st = load_state()
             b = aapda.build_briefing(
                 st["_scored"][:10], st["quakes"], st["_rain_sorted"],
@@ -270,9 +296,12 @@ class Handler(SimpleHTTPRequestHandler):
             # Real historical incidents, replayed as a live stream, labelled.
             # Source file: flood/landslide/heavy-rainfall incidents fetched
             # live from BIPAD (hazard-filtered), saved in data/replay_hazards.json.
+            try:
+                start, days = parse_replay_params(qs)
+            except ValueError as exc:
+                self._json({"error": str(exc)}, code=400)
+                return
             sample = _load_json_file(os.path.join(DATA, "replay_hazards.json"))
-            start = qs.get("start", ["2015-07-03"])[0]
-            days = int(qs.get("days", ["5"])[0])
             end = (datetime.strptime(start, "%Y-%m-%d") + timedelta(days=days)).strftime("%Y-%m-%d")
             raw = [r for r in sample["incidents"]
                    if start <= (r.get("incidentOn") or "")[:10] < end]
@@ -289,6 +318,8 @@ class Handler(SimpleHTTPRequestHandler):
                             "date": c["canonical"]["incident_on"][:10],
                             "lat": c["canonical"]["lat"], "lon": c["canonical"]["lon"],
                             "reports": len(c["members"]), "score": score,
+                            "verified": c["canonical"]["verified"],
+                            "loss_npr": c["canonical"]["loss_npr"],
                             "band": aapda.priority_band(score), "breakdown": bd})
             out.sort(key=lambda x: (x["date"], -x["score"]))
             self._json({"label": "REPLAY — real incidents from %s to %s, NOT happening now"
@@ -302,7 +333,14 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_POST(self):
         if urlparse(self.path).path == "/api/refresh":
-            length = int(self.headers.get("Content-Length") or 0)
+            try:
+                length = int(self.headers.get("Content-Length") or 0)
+            except ValueError:
+                self._json({"error": "bad Content-Length"}, code=400)
+                return
+            if length < 0 or length > 1_000_000:
+                self._json({"error": "request body too large"}, code=413)
+                return
             if length:
                 self.rfile.read(length)
             st = load_state(force_live=True)

@@ -98,7 +98,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   { maxZoom: 18, attribution: '© OpenStreetMap contributors' }).addTo(map);
 
 function bandClass(b){ return 'band ' + b; }
-function esc(s){ return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
 async function loadState(){
   const r = await fetch('/api/state');
@@ -111,7 +111,7 @@ function renderFreshness(){
     '<b>Data honesty:</b> ' + esc(f.note) +
     ' Newest incident in this fetch: <b>' + esc(f.newest_incident || '?') + '</b>.' +
     ' Source: <b>' + esc(state.origin) + '</b>. USGS quakes (last 30 days): <b>' +
-    state.counts.quakes_30d + '</b>.';
+    esc(state.counts.quakes_30d) + '</b>.';
   document.getElementById('counts').textContent =
     state.counts.reports + ' reports → ' + state.counts.incidents + ' incidents (' +
     state.counts.duplicates_removed + ' duplicates removed)';
@@ -123,10 +123,10 @@ function renderQueue(){
   state.clusters.forEach(c => {
     const div = document.createElement('div');
     div.className = 'item' + (selected && selected.id === c.id ? ' sel' : '');
-    div.innerHTML = '<div class="top"><span><b>#' + c.rank + ' ' + esc(c.hazard_en) +
-      '</b> — ' + esc(c.title) + '</span><span class="score">' + c.score + '</span></div>' +
-      '<div><span class="' + bandClass(c.band) + '">' + c.band + '</span> ' +
-      '<span class="meta">' + esc(c.date) + ' · ' + c.reports + ' report' + (c.reports > 1 ? 's' : '') +
+    div.innerHTML = '<div class="top"><span><b>#' + esc(c.rank) + ' ' + esc(c.hazard_en) +
+      '</b> — ' + esc(c.title) + '</span><span class="score">' + esc(c.score) + '</span></div>' +
+      '<div><span class="' + bandClass(c.band) + '">' + esc(c.band) + '</span> ' +
+      '<span class="meta">' + esc(c.date) + ' · ' + esc(c.reports) + ' report' + (c.reports > 1 ? 's' : '') +
       ' · ' + (c.verified ? 'verified' : 'unverified') + '</span></div>' +
       '<div class="meta">' + esc(c.place) + '</div>';
     div.onclick = () => { selected = c; renderQueue(); renderEvidence(); };
@@ -134,8 +134,8 @@ function renderQueue(){
     const color = c.band === 'HIGH' ? '#c0392b' : c.band === 'MEDIUM' ? '#d68910' : '#2e86c1';
     const m = L.circleMarker([c.lat, c.lon], { radius: 6 + Math.min(6, c.score / 15),
       color, fillColor: color, fillOpacity: .7 })
-      .bindPopup('<b>#' + c.rank + ' ' + esc(c.hazard_en) + '</b><br>' + esc(c.title) +
-        '<br>Score ' + c.score + ' (' + c.band + ')');
+      .bindPopup('<b>#' + esc(c.rank) + ' ' + esc(c.hazard_en) + '</b><br>' + esc(c.title) +
+        '<br>Score ' + esc(c.score) + ' (' + esc(c.band) + ')');
     m.addTo(map); markers.push(m);
   });
   if (markers.length) map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
@@ -144,36 +144,36 @@ function renderEvidence(){
   const el = document.getElementById('evidence');
   if (!selected) return;
   const c = selected;
-  let h = '<h3 style="margin:0 0 4px">#' + c.rank + ' ' + esc(c.title) + '</h3>' +
-    '<p class="meta">' + esc(c.place) + ' · ' + esc(c.date) + ' · Score ' + c.score +
-    ' (' + c.band + ')</p><table class="weights">';
+  let h = '<h3 style="margin:0 0 4px">#' + esc(c.rank) + ' ' + esc(c.title) + '</h3>' +
+    '<p class="meta">' + esc(c.place) + ' · ' + esc(c.date) + ' · Score ' + esc(c.score) +
+    ' (' + esc(c.band) + ')</p><table class="weights">';
   for (const [k, v] of Object.entries(c.breakdown))
-    h += '<tr><td>' + esc(k) + '</td><td><b>' + v + '</b></td></tr>';
+    h += '<tr><td>' + esc(k) + '</td><td><b>' + esc(v) + '</b></td></tr>';
   h += '</table><p class="weights">Weights: ' +
-    Object.entries(state.weights).map(([k, v]) => k + ' ' + v).join(' · ') + '</p>';
+    Object.entries(state.weights).map(([k, v]) => esc(k) + ' ' + esc(v)).join(' · ') + '</p>';
   h += '<h4>Evidence chain</h4><ul class="ev">';
-  h += '<li>BIPAD incident #' + c.id + ' (' + esc(c.hazard_en) + ', ' + esc(c.date) +
+  h += '<li>BIPAD incident #' + esc(c.id) + ' (' + esc(c.hazard_en) + ', ' + esc(c.date) +
     ', verified: ' + (c.verified ? 'yes' : 'no') + ')</li>';
-  if (c.reports > 1) h += '<li>' + c.reports + ' reports of the same incident — duplicates merged.</li>';
-  if (c.quake) h += '<li>USGS earthquake M' + c.quake.quake.mag + ', ' + esc(c.quake.quake.place) +
-    ', ' + c.quake.distance_km + ' km away.</li>';
+  if (c.reports > 1) h += '<li>' + esc(c.reports) + ' reports of the same incident — duplicates merged.</li>';
+  if (c.quake) h += '<li>USGS earthquake M' + esc(c.quake.quake.mag) + ', ' + esc(c.quake.quake.place) +
+    ', ' + esc(c.quake.distance_km) + ' km away.</li>';
   if (c.rainfall_mm_7d !== null && c.rainfall_mm_7d !== undefined)
     h += '<li>NASA POWER rainfall, 7 days before the incident at this location: ' +
-      c.rainfall_mm_7d + ' mm.</li>';
+      esc(c.rainfall_mm_7d) + ' mm.</li>';
   else h += '<li>NASA POWER rainfall: not fetched for this incident (only top 15 are fetched).</li>';
   if (c.loss_npr) h += '<li>Reported loss: NPR ' + Number(c.loss_npr).toLocaleString() + ' (BIPAD).</li>';
   h += '</ul>';
   if (c.dedup_reasons && c.dedup_reasons.length)
     h += '<div class="dup"><b>Duplicates removed:</b><br>' + c.dedup_reasons.map(esc).join('<br>') + '</div>';
   h += '<h4>All reports in this cluster</h4><ul class="ev">' +
-    c.members.map(m => '<li>#' + m.id + ' — ' + esc(m.title) + ' (' + esc(m.date) +
+    c.members.map(m => '<li>#' + esc(m.id) + ' — ' + esc(m.title) + ' (' + esc(m.date) +
       ', reported by ' + esc(m.reported_by || '?') + ')</li>').join('') + '</ul>';
   el.innerHTML = h;
 }
 function renderWeights(){
   document.getElementById('weights').innerHTML =
     Object.entries(state.weights).map(([k, v]) =>
-      '<tr><td>' + esc(k) + '</td><td><b>' + v + ' pts</b></td></tr>').join('');
+      '<tr><td>' + esc(k) + '</td><td><b>' + esc(v) + ' pts</b></td></tr>').join('');
 }
 async function renderEval(){
   const r = await fetch('/api/eval');
@@ -207,7 +207,7 @@ document.getElementById('replay').onclick = async () => {
   // Show the replay incidents as the queue, clearly labelled.
   state = { ...state, origin: 'REPLAY (real 2015 data, not live)',
     clusters: rep.incidents.map((c, i) => ({ ...c, rank: i + 1,
-      date: c.date, verified: true, loss_npr: null, members: [],
+      date: c.date, verified: !!c.verified, loss_npr: c.loss_npr ?? null, members: [],
       dedup_reasons: [], quake: null, breakdown: c.breakdown })) };
   renderFreshness(); renderQueue();
 };
