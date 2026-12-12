@@ -1,7 +1,5 @@
 # Aapda Desk (आपदा डेस्क)
 
-[![tests](https://github.com/Code-with-Bibek/aapda-desk/actions/workflows/tests.yml/badge.svg)](https://github.com/Code-with-Bibek/aapda-desk/actions/workflows/tests.yml)
-
 Disaster incident triage and verified briefing desk for Nepal's district
 disaster officials and NGOs. It polls public feeds, removes duplicate
 reports of the same incident, and produces a bilingual briefing where
