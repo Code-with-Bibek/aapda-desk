@@ -1,13 +1,20 @@
-# Aapda Desk — आपदा डेस्क
+# Aapda Desk (आपदा डेस्क)
 
-Live disaster-incident triage and verified briefing desk for Nepal's district
-disaster officials and NGOs. Built for the hackathon mission (recommended
-project #1, score 83.5). **Not published yet — local build, verified here.**
+[![tests](https://github.com/Code-with-Bibek/aapda-desk/actions/workflows/tests.yml/badge.svg)](https://github.com/Code-with-Bibek/aapda-desk/actions/workflows/tests.yml)
+
+Disaster incident triage and verified briefing desk for Nepal's district
+disaster officials and NGOs. It polls public feeds, removes duplicate
+reports of the same incident, and produces a bilingual briefing where
+every line carries its evidence. One honesty note up front: the main
+incident feed (BIPAD) is real but stale, with its newest incident from
+January 2025, so this is a working triage pipeline demonstrated on real
+data, not a live early warning service. See "Data honesty" below.
 
 ## What it does
 
-1. **Polls live feeds, no keys, $0:** BIPAD incident API, USGS earthquake API,
-   NASA POWER rainfall. All verified live 2026-12-11.
+1. **Polls public feeds, no keys, no cost:** BIPAD incident API, USGS
+   earthquake API, NASA POWER rainfall. All three were verified reachable
+   on 2026-12-11; BIPAD's incident data itself is stale (see below).
 2. **Deduplicates:** same hazard + within 5 km + within 72 h + place names
    match (token overlap ≥ 0.8) = one incident, several reports.
 3. **Geo-matches:** nearest USGS quake within 150 km / 14 days; NASA POWER
@@ -20,17 +27,22 @@ project #1, score 83.5). **Not published yet — local build, verified here.**
 6. **Replay mode:** real historical incidents (3-7 July 2015 floods and
    landslides) replayed as a live stream, clearly labelled REPLAY.
 
-No agents, no LLM. The pipeline is deterministic Python a 3rd-semester
-data-science student can explain to judges. (An LLM briefing writer is a
-future optional layer, not needed for the facts.)
+No agents, no LLM. The pipeline is deterministic Python, and every
+score can be traced back to the records behind it. (An LLM briefing
+writer is a future optional layer, not needed for the facts.)
 
 ## Run it
 
 ```bash
-cd ~/workspace/hackathon-mission/aapda-desk
+git clone https://github.com/Code-with-Bibek/aapda-desk.git
+cd aapda-desk
 python3 server.py        # zero dependencies, Python 3.10+ standard library only
 # open http://localhost:8000
 ```
+
+The bundled sample data means the desk works with no network at all;
+the UI labels whether what you are seeing is `live`, `cached`, or
+`sample` data, and replay mode is labelled REPLAY.
 
 Endpoints: `/api/state`, `/api/briefing?lang=en|ne`, `/api/replay`,
 `/api/eval`, `POST /api/refresh`.
@@ -91,7 +103,7 @@ python3 -m unittest discover -s tests -v
 - Optional LLM briefing prose (Gemini Flash free tier) — template briefing
   ships first; LLM only polishes wording, never decides facts.
 - SMS alerting (design only, no live send — honestly mocked in the report).
-- GitHub publish (build verified here; publish is a separate approved step).
+- A scheduled refresh so the cache never silently ages.
 
 ## December 2026 deep audit fixes
 
@@ -116,3 +128,7 @@ regression test in `tests/test_audit.py`. The dedup eval is unchanged:
 - API values interpolated into the page are now all HTML-escaped,
   including numeric fields, so a hostile feed value cannot inject
   markup into the desk UI.
+
+## Licence
+
+MIT. See LICENSE.
